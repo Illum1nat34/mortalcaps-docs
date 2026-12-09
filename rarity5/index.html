@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Пять новых видов для самых крутых фишек</title>
-<meta name="claude:search" content="Пять новых способов показать редкость самых крутых фишек Mortal Caps: шкатулка с глубиной, портал в космос, золотой барельеф, лентикулярный варио с ультрафиолетом и горящая аура. Ролики из движка игры на четырёх фишках, рядом нынешняя легендарная; у каждого вида кнопки «Беру / Может быть / Не то» и заметка. Похоже на пробный лист премиальных кэпсов и вкладышей 90-х.">
+<title>Восемь новых видов для самых крутых фишек</title>
+<meta name="claude:search" content="Восемь новых способов показать редкость самых крутых фишек Mortal Caps: оживший рисунок, огранка бриллиантом, экранчик старого телевизора, шкатулка с глубиной, портал в космос, золотой барельеф, лентикулярный варио с ультрафиолетом и горящая аура. Ролики из движка игры на четырёх фишках, рядом нынешняя легендарная; у каждого вида кнопки «Беру / Может быть / Не то» и заметка. Похоже на пробный лист премиальных кэпсов и вкладышей 90-х.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,600;1,800&display=swap" rel="stylesheet">
 <style>
@@ -27,6 +27,9 @@ h2{font-size:clamp(26px,3.4vw,36px)}
 .show .row{margin:0 auto}
 .labels{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;max-width:1240px;margin:8px auto 0;color:#e9e4d8;font-weight:600;font-size:14px;text-align:center}
 .labels span:first-child{color:#a9a59d}
+.r4,.labels.l4{max-width:1200px}.labels.l4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.round{max-width:1240px;margin:0 auto;padding:clamp(28px,4vw,48px) 0 6px;border-top:2px solid var(--gold)}
+.round p{color:var(--mute);max-width:70ch;margin:10px 0 0}
 video{display:block;width:100%;height:auto;background:var(--vid);border-radius:10px}
 figure{margin:0}
 .row{max-width:1240px;margin:0 auto 18px}
@@ -56,15 +59,53 @@ figure{margin:0}
 .grid.now{margin-bottom:22px}
 #msg{position:fixed;right:14px;bottom:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;color:var(--mute);max-width:80vw}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.labels{font-size:13px}.labels{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.labels{font-size:13px}.labels:not(.l4){grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){video{animation:none}}
 .pick,.note,#msg{display:none!important}</style>
 </head>
 <body>
 <div class="band wrap">
- <h1>Пять новых видов для самых крутых фишек</h1>
- <p class="sub">Не только фон: глубина, металл, переключение картинки и живой огонь. Ролики сняты движком игры на четырёх наших фишках, ничего не генерировалось: каждый вид собирается из рисунка фишки и её маски фона. Слева в ряду — нынешняя легендарная для сравнения. Копия только для просмотра.</p>
- <nav class="nav"><a href="#box">1. Шкатулка</a><a href="#portal">2. Портал</a><a href="#gold">3. Золото</a><a href="#vario">4. Варио</a><a href="#aura">5. Аура</a></nav>
+ <h1>Восемь новых видов для самых крутых фишек</h1>
+ <p class="sub">Сверху три новых, смелее: рисунок оживает, фишка огранена как камень, фишка превращается в телевизор. Ниже первые пять, отметки по ним сохраняются. Все ролики сняты движком игры на четырёх наших фишках, ничего не генерировалось; слева в каждом ряду — нынешняя легендарная. Копия только для просмотра.</p>
+ <nav class="nav"><a href="#alive">6. Ожившая</a><a href="#crystal">7. Кристалл</a><a href="#crt">8. Кинескоп</a><a href="#box">1. Шкатулка</a><a href="#portal">2. Портал</a><a href="#gold">3. Золото</a><a href="#vario">4. Варио</a><a href="#aura">5. Аура</a></nav>
+</div>
+<div class="show">
+ <figure class="row hero r4"><video src="v/vrow3_mut_002.mp4" poster="v/vrow3_mut_002.jpg" muted loop playsinline preload="none"></video><figcaption></figcaption></figure>
+ <div class="labels l4"><span>Сейчас: легендарная</span><span>Ожившая</span><span>Кристалл</span><span>Кинескоп</span></div>
+</div>
+<div class="band">
+
+<section class="look" id="alive" data-k="alive">
+ <header><span class="num">6</span><h2>Ожившая</h2></header>
+ <p class="lead">Рисунок двигается сам. Персонаж дышит и покачивается, потом приседает, вытягивается вверх и дрожит, как желе. Фон остаётся на месте, по нему ходит мягкая тень персонажа. Мелочь вокруг не двигается: у червя на месте остаются летящие обломки, а сам червь с джипом пружинит.</p>
+ <div class="grid"><figure class="tile"><video src="v/mut_002_m6.mp4" poster="v/mut_002_m6.jpg" muted loop playsinline preload="none"></video><figcaption>Глаз-мутант</figcaption></figure><figure class="tile"><video src="v/rob_104_m6.mp4" poster="v/rob_104_m6.jpg" muted loop playsinline preload="none"></video><figcaption>Робот-мозг</figcaption></figure><figure class="tile"><video src="v/pir_036_m6.mp4" poster="v/pir_036_m6.jpg" muted loop playsinline preload="none"></video><figcaption>Акула-пират</figcaption></figure><figure class="tile"><video src="v/kai_075_m6.mp4" poster="v/kai_075_m6.jpg" muted loop playsinline preload="none"></video><figcaption>Песчаный червь</figcaption></figure></div>
+ <p class="need"><b>Что нужно для игры.</b> Скрипт сам выделяет из маски главную фигуру, дорисовывает фон под ней и находит точку опоры у ног, для любой фишки и без генерации. Чем больше вокруг фигуры ровного фона, тем чище движение. У плотных картинок на пике вытягивания на миг видна дорисованная подложка: у червя это размытые пятна у основания.</p>
+ <div class="pick" role="group" aria-label="Отметка">
+  <button data-v="yes">Беру</button><button data-v="maybe">Может быть</button><button data-v="no">Не то</button>
+ </div>
+ <label class="note">Заметка<textarea rows="2" placeholder="что поменять, с чем смешать"></textarea></label>
+</section>
+<section class="look" id="crystal" data-k="crystal">
+ <header><span class="num">7</span><h2>Кристалл</h2></header>
+ <p class="lead">Лицо фишки огранено, как бриллиант: восьмиугольная площадка в центре, вокруг звёздные и клиновидные грани. Каждая грань по-своему преломляет свой кусок рисунка, с радужной каймой. При повороте грани вспыхивают цветом, а раз за круг по камню пробегает огонь. Ободок — полированный металл.</p>
+ <div class="grid"><figure class="tile"><video src="v/mut_002_m7.mp4" poster="v/mut_002_m7.jpg" muted loop playsinline preload="none"></video><figcaption>Глаз-мутант</figcaption></figure><figure class="tile"><video src="v/rob_104_m7.mp4" poster="v/rob_104_m7.jpg" muted loop playsinline preload="none"></video><figcaption>Робот-мозг</figcaption></figure><figure class="tile"><video src="v/pir_036_m7.mp4" poster="v/pir_036_m7.jpg" muted loop playsinline preload="none"></video><figcaption>Акула-пират</figcaption></figure><figure class="tile"><video src="v/kai_075_m7.mp4" poster="v/kai_075_m7.jpg" muted loop playsinline preload="none"></video><figcaption>Песчаный червь</figcaption></figure></div>
+ <p class="need"><b>Что нужно для игры.</b> Нужен только рисунок: огранку рисует шейдер. Маска нужна лишь затем, чтобы персонаж ломался слабее фона. Генерации нет. В маленьком размере линии огранки мельчают — проверить в паке.</p>
+ <div class="pick" role="group" aria-label="Отметка">
+  <button data-v="yes">Беру</button><button data-v="maybe">Может быть</button><button data-v="no">Не то</button>
+ </div>
+ <label class="note">Заметка<textarea rows="2" placeholder="что поменять, с чем смешать"></textarea></label>
+</section>
+<section class="look" id="crt" data-k="crt">
+ <header><span class="num">8</span><h2>Кинескоп</h2></header>
+ <p class="lead">Фишка становится экранчиком старого телевизора: выпуклое стекло, строки развёртки, точки люминофора. За круг: глитч с разъехавшимися строками, переключение канала со снегом, прокрутка кадра. В конце телевизор выключается — картинка сжимается в линию, потом в точку — и включается снова. Ободок — тёмная пластмасса корпуса.</p>
+ <div class="grid"><figure class="tile"><video src="v/mut_002_m8.mp4" poster="v/mut_002_m8.jpg" muted loop playsinline preload="none"></video><figcaption>Глаз-мутант</figcaption></figure><figure class="tile"><video src="v/rob_104_m8.mp4" poster="v/rob_104_m8.jpg" muted loop playsinline preload="none"></video><figcaption>Робот-мозг</figcaption></figure><figure class="tile"><video src="v/pir_036_m8.mp4" poster="v/pir_036_m8.jpg" muted loop playsinline preload="none"></video><figcaption>Акула-пират</figcaption></figure><figure class="tile"><video src="v/kai_075_m8.mp4" poster="v/kai_075_m8.jpg" muted loop playsinline preload="none"></video><figcaption>Песчаный червь</figcaption></figure></div>
+ <p class="need"><b>Что нужно для игры.</b> Нужен только рисунок, без маски и генерации. Бликов на стекле нет. В мелком размере строки и точки сами гаснут, чтобы не рябило; глитчи и выключение видны в любом размере.</p>
+ <div class="pick" role="group" aria-label="Отметка">
+  <button data-v="yes">Беру</button><button data-v="maybe">Может быть</button><button data-v="no">Не то</button>
+ </div>
+ <label class="note">Заметка<textarea rows="2" placeholder="что поменять, с чем смешать"></textarea></label>
+</section>
+ <div class="round"><h2>Первые пять</h2><p>Глубина, металл, переключение картинки и живой огонь: шкатулка, портал, золото, варио, аура.</p></div>
 </div>
 <div class="show">
  <figure class="row hero"><video src="v/vrow_mut_002.mp4" poster="v/vrow_mut_002.jpg" muted loop playsinline preload="none"></video><figcaption></figcaption></figure>
@@ -125,8 +166,10 @@ figure{margin:0}
 </div>
 <div class="band" style="border-top:1px solid var(--line)">
  <div class="foot">
-  <h2>Все пять рядом, мельче</h2>
-  <p class="sub" style="margin-bottom:16px">Тот же порядок: нынешняя легендарная, потом виды 1–5. Так фишка выглядит ближе к размеру в паке и альбоме.</p>
+  <h2>Все рядом, мельче</h2>
+  <p class="sub" style="margin-bottom:16px">Так фишка выглядит ближе к размеру в паке и альбоме. Сначала нынешняя легендарная и виды 6–8:</p>
+  <figure class="row r4"><video src="v/vrow3_rob_104.mp4" poster="v/vrow3_rob_104.jpg" muted loop playsinline preload="none"></video><figcaption>Робот-мозг</figcaption></figure><figure class="row r4"><video src="v/vrow3_pir_036.mp4" poster="v/vrow3_pir_036.jpg" muted loop playsinline preload="none"></video><figcaption>Акула-пират</figcaption></figure><figure class="row r4"><video src="v/vrow3_kai_075.mp4" poster="v/vrow3_kai_075.jpg" muted loop playsinline preload="none"></video><figcaption>Песчаный червь</figcaption></figure>
+  <p class="sub" style="margin:22px 0 16px">Нынешняя легендарная и виды 1–5:</p>
   <figure class="row"><video src="v/vrow_rob_104.mp4" poster="v/vrow_rob_104.jpg" muted loop playsinline preload="none"></video><figcaption>Робот-мозг</figcaption></figure><figure class="row"><video src="v/vrow_pir_036.mp4" poster="v/vrow_pir_036.jpg" muted loop playsinline preload="none"></video><figcaption>Акула-пират</figcaption></figure><figure class="row"><video src="v/vrow_kai_075.mp4" poster="v/vrow_kai_075.jpg" muted loop playsinline preload="none"></video><figcaption>Песчаный червь</figcaption></figure>
   <h2 style="margin-top:28px">Сейчас: легендарная в игре</h2>
   <p class="sub" style="margin-bottom:16px">Те же четыре фишки так, как легендарные выглядят в игре сейчас (кольца Б, коммит accbfae).</p>
