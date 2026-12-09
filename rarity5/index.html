@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пять новых видов для самых крутых фишек</title>
+<meta name="claude:search" content="Пять новых способов показать редкость самых крутых фишек Mortal Caps: шкатулка с глубиной, портал в космос, золотой барельеф, лентикулярный варио с ультрафиолетом и горящая аура. Ролики из движка игры на четырёх фишках, рядом нынешняя легендарная; у каждого вида кнопки «Беру / Может быть / Не то» и заметка. Похоже на пробный лист премиальных кэпсов и вкладышей 90-х.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,600;1,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: коротко, по делу, разговор с Иваном над столом с фишками
+   IDEA: витрина коллекционера: фишки крутятся под стеклом, под каждой бирка
+   PICTURE: живой ряд «сейчас + пять новых» на одной фишке, во всю ширину
+   COLOUR and TYPE: графит стола из роликов, золото бирок, один красный акцент; Rubik 800 italic как в игре
+   LAYOUT: ряд-витрина сверху, дальше по виду на экран: описание, четыре фишки, отметка */
+:root{color-scheme:light dark;--bg:light-dark(#f2efe8,#1d1f23);--card:light-dark(#fffdf8,#26292e);--ink:light-dark(#1b1b1d,#eeeae2);--mute:light-dark(#5d5a55,#a9a59d);--gold:light-dark(#9a6b12,#f0c45a);--red:#e2402f;--line:light-dark(#d9d3c6,#383b42);--vid:#1f2126}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-weight:800;font-style:italic;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,52px)}
+h2{font-size:clamp(26px,3.4vw,36px)}
+.sub{color:var(--mute);max-width:70ch;margin:12px 0 0}
+.show{background:var(--vid);padding:clamp(14px,2.4vw,28px) max(3vw,12px) 18px}
+.show .row{margin:0 auto}
+.labels{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;max-width:1240px;margin:8px auto 0;color:#e9e4d8;font-weight:600;font-size:14px;text-align:center}
+.labels span:first-child{color:#a9a59d}
+video{display:block;width:100%;height:auto;background:var(--vid);border-radius:10px}
+figure{margin:0}
+.row{max-width:1240px;margin:0 auto 18px}
+.row figcaption{color:var(--mute);font-size:14px;margin-top:4px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.nav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;font-size:15px}
+.nav a:hover,.nav a:focus-visible{border-color:var(--gold);outline:none}
+.look{max-width:1240px;margin:0 auto;padding:clamp(28px,4vw,48px) 0;border-top:1px solid var(--line)}
+.look header{display:flex;align-items:center;gap:14px}
+.num{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#1d1f23;font-weight:800;font-style:italic;font-size:22px}
+.lead{max-width:70ch;margin:12px 0 18px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tile figcaption{color:var(--mute);font-size:14px;margin-top:6px;text-align:center}
+.need{color:var(--mute);max-width:80ch;margin:16px 0 0;font-size:15px}
+.need b{color:var(--ink);font-weight:600}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pick button{font:600 16px Rubik,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.pick button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.pick button[aria-pressed=true][data-v=yes]{background:var(--gold);border-color:var(--gold);color:#1d1f23}
+.pick button[aria-pressed=true][data-v=maybe]{background:light-dark(#e8e0cf,#4a4536);border-color:var(--gold)}
+.pick button[aria-pressed=true][data-v=no]{background:var(--red);border-color:var(--red);color:#fff}
+.note{display:block;margin-top:12px;color:var(--mute);font-size:14px;max-width:720px}
+.note textarea{display:block;width:100%;margin-top:4px;font:16px/1.4 Rubik,system-ui,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);resize:vertical}
+.note textarea:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.foot{max-width:1240px;margin:0 auto}
+.foot h2{margin-bottom:10px}
+.grid.now{margin-bottom:22px}
+#msg{position:fixed;right:14px;bottom:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;color:var(--mute);max-width:80vw}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.labels{font-size:13px}.labels{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){video{animation:none}}
+.pick,.note,#msg{display:none!important}</style>
+</head>
+<body>
+<div class="band wrap">
+ <h1>Пять новых видов для самых крутых фишек</h1>
+ <p class="sub">Не только фон: глубина, металл, переключение картинки и живой огонь. Ролики сняты движком игры на четырёх наших фишках, ничего не генерировалось: каждый вид собирается из рисунка фишки и её маски фона. Слева в ряду — нынешняя легендарная для сравнения. Копия только для просмотра.</p>
+ <nav class="nav"><a href="#box">1. Шкатулка</a><a href="#portal">2. Портал</a><a href="#gold">3. Золото</a><a href="#vario">4. Варио</a><a href="#aura">5. Аура</a></nav>
+</div>
+<div class="show">
+ <figure class="row hero"><video src="v/vrow_mut_002.mp4" poster="v/vrow_mut_002.jpg" muted loop playsinline preload="none"></video><figcaption></figcaption></figure>
+ <div class="labels"><span>Сейчас: легендарная</span><span>Шкатулка</span><span>Портал</span><span>Золото</span><span>Варио</span><span>Аура</span></div>
+</div>
+<div class="band">
+
+<section class="look" id="box" data-k="box">
+ <header><span class="num">1</span><h2>Шкатулка</h2></header>
+ <p class="lead">Фон проваливается вглубь фишки, как дно коробки-диорамы. Персонаж остаётся сверху вырезанной картонкой: на дне лежит его тень, при повороте виден белый срез картона, а по краю окна — тёмные стенки коробки. Глубина читается только в движении, в паке и на столе фишка будто сделана объёмной.</p>
+ <div class="grid"><figure class="tile"><video src="v/mut_002_m1.mp4" poster="v/mut_002_m1.jpg" muted loop playsinline preload="none"></video><figcaption>Глаз-мутант</figcaption></figure><figure class="tile"><video src="v/rob_104_m1.mp4" poster="v/rob_104_m1.jpg" muted loop playsinline preload="none"></video><figcaption>Робот-мозг</figcaption></figure><figure class="tile"><video src="v/pir_036_m1.mp4" poster="v/pir_036_m1.jpg" muted loop playsinline preload="none"></video><figcaption>Акула-пират</figcaption></figure><figure class="tile"><video src="v/kai_075_m1.mp4" poster="v/kai_075_m1.jpg" muted loop playsinline preload="none"></video><figcaption>Песчаный червь</figcaption></figure></div>
+ <p class="need"><b>Что нужно для игры.</b> Рисунок и маска фона уже есть. Фон под персонажем (его видно на дне) и тень скрипт дорисовывает сам, для всех 216 фишек, без генерации. Важна точность маски: что маска отдала фону, то провалится вниз.</p>
+ <div class="pick" role="group" aria-label="Отметка">
+  <button data-v="yes">Беру</button><button data-v="maybe">Может быть</button><button data-v="no">Не то</button>
+ </div>
+ <label class="note">Заметка<textarea rows="2" placeholder="что поменять, с чем смешать"></textarea></label>
+</section>
+<section class="look" id="portal" data-k="portal">
+ <header><span class="num">2</span><h2>Портал</h2></header>
+ <p class="lead">Фон становится окном в космос: далёкая туманность медленно поворачивается, звёзды летят навстречу росчерками, по краю светится кольцо. Персонаж стоит на пороге и подсвечен сзади. Цвет космоса у каждой фишки свой.</p>
+ <div class="grid"><figure class="tile"><video src="v/mut_002_m2.mp4" poster="v/mut_002_m2.jpg" muted loop playsinline preload="none"></video><figcaption>Глаз-мутант</figcaption></figure><figure class="tile"><video src="v/rob_104_m2.mp4" poster="v/rob_104_m2.jpg" muted loop playsinline preload="none"></video><figcaption>Робот-мозг</figcaption></figure><figure class="tile"><video src="v/pir_036_m2.mp4" poster="v/pir_036_m2.jpg" muted loop playsinline preload="none"></video><figcaption>Акула-пират</figcaption></figure><figure class="tile"><video src="v/kai_075_m2.mp4" poster="v/kai_075_m2.jpg" muted loop playsinline preload="none"></video><figcaption>Песчаный червь</figcaption></figure></div>
+ <p class="need"><b>Что нужно для игры.</b> Нужны маска и два цвета на фишку (их можно брать из рисунка автоматически). Контур для подсветки скрипт считает сам, космос рисует шейдер, новых картинок нет.</p>
+ <div class="pick" role="group" aria-label="Отметка">
+  <button data-v="yes">Беру</button><button data-v="maybe">Может быть</button><button data-v="no">Не то</button>
+ </div>
+ <label class="note">Заметка<textarea rows="2" placeholder="что поменять, с чем смешать"></textarea></label>
+</section>
+<section class="look" id="gold" data-k="gold">
+ <header><span class="num">3</span><h2>Золотой барельеф</h2></header>
+ <p class="lead">Рисунок фона становится чеканным золотом: его штрихи выдавлены рельефом, металл ловит свет при повороте. Персонаж лежит сверху глянцевой печатной накладкой с фаской по краю.</p>
+ <div class="grid"><figure class="tile"><video src="v/mut_002_m3.mp4" poster="v/mut_002_m3.jpg" muted loop playsinline preload="none"></video><figcaption>Глаз-мутант</figcaption></figure><figure class="tile"><video src="v/rob_104_m3.mp4" poster="v/rob_104_m3.jpg" muted loop playsinline preload="none"></video><figcaption>Робот-мозг</figcaption></figure><figure class="tile"><video src="v/pir_036_m3.mp4" poster="v/pir_036_m3.jpg" muted loop playsinline preload="none"></video><figcaption>Акула-пират</figcaption></figure><figure class="tile"><video src="v/kai_075_m3.mp4" poster="v/kai_075_m3.jpg" muted loop playsinline preload="none"></video><figcaption>Песчаный червь</figcaption></figure></div>
+ <p class="need"><b>Что нужно для игры.</b> Рельеф скрипт строит из самого рисунка фона, для любой фишки. Где фон ровный (заливка, блёстки), рельефа меньше: там будет гладкое чеканное золото.</p>
+ <div class="pick" role="group" aria-label="Отметка">
+  <button data-v="yes">Беру</button><button data-v="maybe">Может быть</button><button data-v="no">Не то</button>
+ </div>
+ <label class="note">Заметка<textarea rows="2" placeholder="что поменять, с чем смешать"></textarea></label>
+</section>
+<section class="look" id="vario" data-k="vario">
+ <header><span class="num">4</span><h2>Варио: ультрафиолет</h2></header>
+ <p class="lead">Переливашка из 90-х: под тонкими линзами два кадра. Повернёшь в одну сторону — обычная печать, в другую — та же фишка под ультрафиолетовой лампой: кислотные цвета, светящиеся белые, чёрная тушь. Кадр меняется полосой, которая бежит по фишке.</p>
+ <div class="grid"><figure class="tile"><video src="v/mut_002_m4.mp4" poster="v/mut_002_m4.jpg" muted loop playsinline preload="none"></video><figcaption>Глаз-мутант</figcaption></figure><figure class="tile"><video src="v/rob_104_m4.mp4" poster="v/rob_104_m4.jpg" muted loop playsinline preload="none"></video><figcaption>Робот-мозг</figcaption></figure><figure class="tile"><video src="v/pir_036_m4.mp4" poster="v/pir_036_m4.jpg" muted loop playsinline preload="none"></video><figcaption>Акула-пират</figcaption></figure><figure class="tile"><video src="v/kai_075_m4.mp4" poster="v/kai_075_m4.jpg" muted loop playsinline preload="none"></video><figcaption>Песчаный червь</figcaption></figure></div>
+ <p class="need"><b>Что нужно для игры.</b> Второй кадр (ультрафиолет) скрипт делает из рисунка для всех фишек. Вместо него можно поставить любой другой второй кадр, например персонажа в другой позе: это будет настоящий варио с движением, но тогда на каждую фишку нужна генерация.</p>
+ <div class="pick" role="group" aria-label="Отметка">
+  <button data-v="yes">Беру</button><button data-v="maybe">Может быть</button><button data-v="no">Не то</button>
+ </div>
+ <label class="note">Заметка<textarea rows="2" placeholder="что поменять, с чем смешать"></textarea></label>
+</section>
+<section class="look" id="aura" data-k="aura">
+ <header><span class="num">5</span><h2>Аура</h2></header>
+ <p class="lead">Персонаж горит: вокруг силуэта бегут вверх языки пламени в стиле аниме, за спиной крутятся манга-лучи, фон приглушён, летят искры. Цвет огня у каждой фишки свой.</p>
+ <div class="grid"><figure class="tile"><video src="v/mut_002_m5.mp4" poster="v/mut_002_m5.jpg" muted loop playsinline preload="none"></video><figcaption>Глаз-мутант</figcaption></figure><figure class="tile"><video src="v/rob_104_m5.mp4" poster="v/rob_104_m5.jpg" muted loop playsinline preload="none"></video><figcaption>Робот-мозг</figcaption></figure><figure class="tile"><video src="v/pir_036_m5.mp4" poster="v/pir_036_m5.jpg" muted loop playsinline preload="none"></video><figcaption>Акула-пират</figcaption></figure><figure class="tile"><video src="v/kai_075_m5.mp4" poster="v/kai_075_m5.jpg" muted loop playsinline preload="none"></video><figcaption>Песчаный червь</figcaption></figure></div>
+ <p class="need"><b>Что нужно для игры.</b> Огонь идёт по контуру маски, поэтому маска нужна точная. Расстояние до контура скрипт считает сам. Нагрузка — один шейдер, как у нынешней легендарной.</p>
+ <div class="pick" role="group" aria-label="Отметка">
+  <button data-v="yes">Беру</button><button data-v="maybe">Может быть</button><button data-v="no">Не то</button>
+ </div>
+ <label class="note">Заметка<textarea rows="2" placeholder="что поменять, с чем смешать"></textarea></label>
+</section>
+</div>
+<div class="band" style="border-top:1px solid var(--line)">
+ <div class="foot">
+  <h2>Все пять рядом, мельче</h2>
+  <p class="sub" style="margin-bottom:16px">Тот же порядок: нынешняя легендарная, потом виды 1–5. Так фишка выглядит ближе к размеру в паке и альбоме.</p>
+  <figure class="row"><video src="v/vrow_rob_104.mp4" poster="v/vrow_rob_104.jpg" muted loop playsinline preload="none"></video><figcaption>Робот-мозг</figcaption></figure><figure class="row"><video src="v/vrow_pir_036.mp4" poster="v/vrow_pir_036.jpg" muted loop playsinline preload="none"></video><figcaption>Акула-пират</figcaption></figure><figure class="row"><video src="v/vrow_kai_075.mp4" poster="v/vrow_kai_075.jpg" muted loop playsinline preload="none"></video><figcaption>Песчаный червь</figcaption></figure>
+  <h2 style="margin-top:28px">Сейчас: легендарная в игре</h2>
+  <p class="sub" style="margin-bottom:16px">Те же четыре фишки так, как легендарные выглядят в игре сейчас (кольца Б, коммит accbfae).</p>
+  <div class="grid now"><figure class="tile"><video src="v/mut_002_m0.mp4" poster="v/mut_002_m0.jpg" muted loop playsinline preload="none"></video><figcaption>Глаз-мутант</figcaption></figure><figure class="tile"><video src="v/rob_104_m0.mp4" poster="v/rob_104_m0.jpg" muted loop playsinline preload="none"></video><figcaption>Робот-мозг</figcaption></figure><figure class="tile"><video src="v/pir_036_m0.mp4" poster="v/pir_036_m0.jpg" muted loop playsinline preload="none"></video><figcaption>Акула-пират</figcaption></figure><figure class="tile"><video src="v/kai_075_m0.mp4" poster="v/kai_075_m0.jpg" muted loop playsinline preload="none"></video><figcaption>Песчаный червь</figcaption></figure></div>
+  <p class="sub" style="margin-bottom:16px">У Робота-мозга маска игры считает рисунком фиолетовые блёстки между рукой и головой. Для новых видов я поправил маску только в этих роликах, в игре она прежняя.</p>
+  <label class="note" data-k="all" style="max-width:none">Общая заметка<textarea id="note_all" rows="3" placeholder="что смешать, для какой редкости, что переделать"></textarea></label>
+ </div>
+</div>
+<div id="msg" role="status">Отметки загружаются…</div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const msg=t=>{$('msg').textContent=t};
+// play only what is on screen (24 clips on the page)
+const io=new IntersectionObserver(es=>{for(const e of es){const v=e.target;if(e.isIntersecting){v.preload='auto';const p=v.play();if(p)p.catch(()=>{})}else v.pause()}},{rootMargin:'120px'});
+document.querySelectorAll('video').forEach(v=>io.observe(v));
+let db=null,marks={};
+function paint(){
+ for(const s of document.querySelectorAll('.look')){
+  const m=marks[s.dataset.k]||{};
+  for(const b of s.querySelectorAll('.pick button'))b.setAttribute('aria-pressed',String(m.pick===b.dataset.v));
+  const t=s.querySelector('textarea');if(document.activeElement!==t)t.value=m.note||'';
+ }
+ const a=$('note_all');if(document.activeElement!==a)a.value=(marks.all||{}).note||'';
+}
+const chains={};
+function save(id,patch){
+ const next={...(marks[id]||{}),...patch,at:Date.now()};marks[id]=next;paint();
+ if(!db){msg('Отметка видна только здесь: база недоступна');return}
+ chains[id]=(chains[id]||Promise.resolve()).then(()=>db.collection('marks').doc(id).set(next)).then(()=>msg('Сохранено')).catch(e=>msg('Не сохранилось: '+(e&&e.message||e)));
+}
+document.addEventListener('click',e=>{const b=e.target.closest('.pick button');if(!b)return;const k=b.closest('.look').dataset.k;const cur=(marks[k]||{}).pick;save(k,{pick:cur===b.dataset.v?'':b.dataset.v})});
+document.addEventListener('change',e=>{if(e.target.tagName!=='TEXTAREA')return;const box=e.target.closest('[data-k]');if(!box)return;const k=box.dataset.k;if((marks[k]||{}).note!==e.target.value)save(k,{note:e.target.value})});
+paint();
+(async()=>{
+ const use=window.claude&&window.claude.use;
+ try{db=use?await window.claude.use('db'):null}catch(e){db=null}
+ if(!db){msg('Отметки не сохранятся: база недоступна');return}
+ const t=setTimeout(()=>msg('База отвечает долго…'),10000);
+ db.collection('marks').onSnapshot(q=>{clearTimeout(t);const m={};q.docs.forEach(d=>m[d.id]={...d.data()});marks=m;paint();msg(q.docs.length?'Отметок: '+q.docs.length:'Отметок пока нет')},
+  e=>{clearTimeout(t);msg('Ошибка базы: '+(e&&e.message||e))});
+})();
+}
+</script>
+</body>
+</html>
